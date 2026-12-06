@@ -1,15 +1,11 @@
-![Python Developer / ML Engineer](banner-forest.png)
+![Kirill Krotkov · Software Developer](./banner-signal.svg)
 
-## My Stack
+I build web apps and Python tools, and explore machine learning through hands-on projects. Open to ML / Data Science internships.
 
-[![Python](https://img.shields.io/badge/Python-991B1B?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
-[![NumPy](https://img.shields.io/badge/NumPy-991B1B?style=for-the-badge&logo=numpy&logoColor=white)](https://numpy.org/)
-[![pandas](https://img.shields.io/badge/pandas-991B1B?style=for-the-badge&logo=pandas&logoColor=white)](https://pandas.pydata.org/)
-[![scikit-learn](https://img.shields.io/badge/scikit--learn-991B1B?style=for-the-badge&logo=scikitlearn&logoColor=white)](https://scikit-learn.org/)
-[![PyTorch](https://img.shields.io/badge/PyTorch-991B1B?style=for-the-badge&logo=pytorch&logoColor=white)](https://pytorch.org/)
-[![Git](https://img.shields.io/badge/Git-991B1B?style=for-the-badge&logo=git&logoColor=white)](https://git-scm.com/)
-[![SQL](https://img.shields.io/badge/SQL-991B1B?style=for-the-badge&logo=postgresql&logoColor=white)](https://www.postgresql.org/docs/current/tutorial-sql.html)
+## Selected projects
 
-<p align="center">
-  <em>Studying machine learning and building Python projects.</em>
-</p>
+- [Message Prioritization](https://github.com/krotkovkirill/prioritization-of-messages) — classifies Russian-language messages by urgency using TF-IDF and PyTorch. Reports precision, recall and F1 per class.
+- [Different Tastes](https://github.com/krotkovkirill/Different-Tastes) — Python web app with a FastAPI endpoint for an iPhone widget, SQLite, Docker Compose and tests in GitHub Actions.
+- [ProgressLog](https://github.com/krotkovkirill/ProgressLog) — predicts a day's rating from a short description using Ridge regression and evaluates the model with MAE.
+
+**Tools:** Python · pandas · NumPy · scikit-learn · PyTorch · SQL · Docker · Git
