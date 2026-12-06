@@ -1,4 +1,4 @@
-![Python Developer / ML Engineer](banner-forest.png)
+![Red hands on a black background](banner-hands.jpg)
 
 ## My Stack
 
