@@ -1,5 +1,7 @@
 ![Red hands on a black background](banner-hands.jpg)
 
+# Python Developer
+
 ## My Stack
 
 [![Python](https://img.shields.io/badge/Python-991B1B?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
