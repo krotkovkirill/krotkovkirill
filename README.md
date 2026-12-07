@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./software-developer.svg" width="432" alt="Software Developer"><br>
+  <img src="./software-developer-black.svg" width="432" alt="Software Developer"><br>
   <img src="./banner-eye.png" alt="Red ASCII eye on a black terminal background">
 </p>
 
