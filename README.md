@@ -1,4 +1,4 @@
-![Red hands on a black background](banner-hands.jpg)
+![Red ASCII eye on a black terminal background](banner-eye.png)
 
 # Python Developer
 
