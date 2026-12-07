@@ -1,8 +1,7 @@
-<h1 align="center">
-  <img src="./software-developer.svg" width="480" alt="Software Developer">
-</h1>
-
-![Red ASCII eye on a black terminal background](banner-eye.png)
+<p align="center">
+  <img src="./software-developer.svg" width="432" alt="Software Developer"><br>
+  <img src="./banner-eye.png" alt="Red ASCII eye on a black terminal background">
+</p>
 
 ## My Stack
 
