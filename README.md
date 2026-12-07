@@ -6,7 +6,7 @@
 ## My Stack
 
 [![Python](https://img.shields.io/badge/Python-991B1B?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
-[![SQL](https://img.shields.io/badge/SQL-991B1B?style=for-the-badge)](https://www.postgresql.org/docs/current/tutorial-sql.html)
+[![PostgreSQL](https://img.shields.io/badge/PostgreSQL-991B1B?style=for-the-badge&logo=postgresql&logoColor=white)](https://www.postgresql.org/)
 [![Docker](https://img.shields.io/badge/Docker-991B1B?style=for-the-badge&logo=docker&logoColor=white)](https://www.docker.com/)
 [![Bash](https://img.shields.io/badge/Bash-991B1B?style=for-the-badge&logo=gnubash&logoColor=white)](https://www.gnu.org/software/bash/)
 [![NumPy](https://img.shields.io/badge/NumPy-991B1B?style=for-the-badge&logo=numpy&logoColor=white)](https://numpy.org/)
