@@ -1,6 +1,6 @@
 <p align="center">
   <img src="./software-developer-black.svg" width="432" alt="Software Developer"><br>
-  <img src="./banner-eye.png" alt="Red ASCII eye on a black terminal background">
+  <img src="./banner-eyes.webp" alt="Two red ASCII eyes on a black terminal background">
 </p>
 
 ## My Stack
