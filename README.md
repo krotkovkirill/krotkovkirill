@@ -2,6 +2,8 @@
 
 **Software Developer**
 
+[![Telegram](https://img.shields.io/badge/Telegram-229ED9?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/kkcvw)
+
 ## About me
 
 - 🛠️ I build Python apps and enjoy turning ideas into working tools.
