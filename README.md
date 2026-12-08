@@ -12,7 +12,3 @@
 
 **Development** · `Python` · `PostgreSQL` · `Docker` · `Bash` · `Git`  
 **Data & ML** · `NumPy` · `pandas` · `scikit-learn` · `PyTorch`
-
-## Languages
-
-![Primary languages of public repositories: Python in 3, JavaScript in 1.](./repo-languages.svg)
