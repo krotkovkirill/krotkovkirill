@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="370" height="116" viewBox="0 0 370 116" role="img" aria-labelledby="title">
+  <title id="title">Primary languages: Python in 3 repositories, JavaScript in 1</title>
+  <g fill="none" stroke-width="14" transform="rotate(-90 55 58)">
+    <circle cx="55" cy="58" r="44" stroke="#E0A627"/>
+    <circle cx="55" cy="58" r="44" pathLength="100" stroke="#4387C5" stroke-dasharray="75 25"/>
+  </g>
+  <g fill="#687D93" font-family="system-ui, -apple-system, Segoe UI, sans-serif">
+    <text x="55" y="66" text-anchor="middle" font-size="24" font-weight="650">4</text>
+    <circle cx="130" cy="43" r="5" fill="#4387C5"/>
+    <text x="143" y="49" font-size="16" font-weight="600">Python · 3 repos</text>
+    <circle cx="130" cy="76" r="5" fill="#E0A627"/>
+    <text x="143" y="82" font-size="16" font-weight="600">JavaScript · 1 repo</text>
+  </g>
+</svg>

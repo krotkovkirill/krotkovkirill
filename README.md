@@ -1,6 +1,4 @@
-# Hi, I'm Kirill 👋
-
-**Software Developer**
+# Software Developer
 
 [![Telegram](https://img.shields.io/badge/Telegram-229ED9?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/kkcvw)
 
@@ -15,6 +13,6 @@
 **Development** · `Python` · `PostgreSQL` · `Docker` · `Bash` · `Git`  
 **Data & ML** · `NumPy` · `pandas` · `scikit-learn` · `PyTorch`
 
-## 📊 GitHub at a glance
+## Languages
 
-![GitHub snapshot, 8 Dec 2026: 5 public repositories. By primary language: 3 Python, 1 JavaScript, 1 without a language label.](./github-at-a-glance.svg)
+![Primary languages of public repositories: Python in 3, JavaScript in 1.](./repo-languages.svg)
